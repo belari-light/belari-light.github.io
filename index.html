@@ -1,0 +1,147 @@
+<html>
+<head>
+<title>Главная страница</title>
+<style>
+    /* Стили для выпадающего меню */
+    .dropdown {
+        position: relative;
+        display: inline-block;
+        margin-top: 20px; /* Отступ сверху */
+    }
+    
+    .dropbtn {
+        color: #333333;
+        cursor: pointer;
+        margin: 0;
+    }
+    
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #9999CC;
+        min-width: 200px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1;
+        border: 1px solid #330000;
+    }
+    
+    .dropdown-content a {
+        color: #333333;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+        font-family: Tahoma;
+        font-size: 14px;
+    }
+    
+    .dropdown-content a:hover {
+        background-color: #999999;
+    }
+    
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+    
+    /* Стили для блока с информацией */
+    .info-block {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #999999; /* Серый цвет как у ячеек таблиц */
+        border: 1px solid #330000;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        font-family: Tahoma;
+        color: #333333;
+        display: none; /* Скрыт по умолчанию */
+    }
+    
+    .info-block.show {
+        display: block;
+    }
+</style>
+</head>
+
+<body text="#333333" bgcolor="#999999" background="mramor-2.jpg" link="#330000">
+<div align="center">
+
+<br>
+<br>
+<br>
+<br>
+<font size="+3" face="Tahoma"><b> Описание разделов </b></font>
+<br>
+<font size="+3" face="Tahoma"><b> системного программного обеспечения </b></font>
+<br>
+<br>
+<br>
+<br>
+<table bgcolor="#9999CC" cellspacing="5" cellpadding="0">
+<tr>
+<td height="50" width="400" bgcolor="#999999" valign="center"><center><a href="Средства оперативного восстановления системы.html" target="_blank"> Средства оперативного восстановления системы </a></center></td>
+</tr>
+</table>
+<br>
+<br>
+<table bgcolor="#9999CC" cellspacing="5" cellpadding="0">
+<tr>
+<td height="50" width="400" bgcolor="#999999" valign="center"><center><a href="Утилиты обслуживания жёстких дисков.html" target="_blank"> Утилиты обслуживания жёстких дисков </a></center></td>
+</tr>
+</table>
+<br>
+<br>
+<table bgcolor="#9999CC" cellspacing="5" cellpadding="0">
+<tr>
+<td height="50" width="400" bgcolor="#999999" valign="center"><center><a href="Выбор операционной системы.html" target="_blank"> Выбор операционной системы </a></center></td>
+</tr>
+</table>
+<br>
+<br>
+<table bgcolor="#9999CC" cellspacing="5" cellpadding="0">
+<tr>
+<td height="50" width="400" bgcolor="#999999" valign="center"><center><a href="Выбор файловой системы и разметка жёсткого диска.html" target="_blank"> Выбор файловой системы и разметка жёсткого диска </a></center></td>
+</tr>
+</table>
+<br>
+<br>
+
+<!-- Выпадающее меню с надписью -->
+<div class="dropdown">
+    <font color="#333333"><H3 class="dropbtn"> Дополнительная информация </H3></font>
+    <div class="dropdown-content">
+        <a href="#" onclick="showInfo('work'); return false;">Информация о работе</a>
+        <a href="#" onclick="showInfo('user'); return false;">Информация о пользователе</a>
+    </div>
+</div>
+
+<!-- Блоки с информацией -->
+<div id="work-info" class="info-block">
+    <b>Информация о работе:</b><br>
+    Сайт, разработанный по дисциплине "Web-технологии в информационных системах"
+</div>
+
+<div id="user-info" class="info-block">
+    <b>Информация о пользователе:</b><br>
+    Работу выполнила студентка ИЦТМС-4-2 Белова Арина Дмитриевна
+</div>
+
+</div>
+
+<script>
+function showInfo(type) {
+    // Скрываем оба блока
+    document.getElementById('work-info').classList.remove('show');
+    document.getElementById('user-info').classList.remove('show');
+    
+    // Показываем нужный блок
+    if (type === 'work') {
+        document.getElementById('work-info').classList.add('show');
+    } else if (type === 'user') {
+        document.getElementById('user-info').classList.add('show');
+    }
+}
+</script>
+
+</body>
+</html>
